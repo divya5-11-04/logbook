@@ -3,7 +3,7 @@
 Log what you build. Get a recruiter-friendly LinkedIn post, an auto-updating resume, and
 a "what to learn next" ranking backed by real job-posting skill frequency data — not a guess.
 
-Stack: **Next.js (App Router)** + **Supabase** (Postgres + Auth: email/password and OAuth) + **Anthropic API**,
+Stack: **Next.js (App Router)** + **Supabase** (Postgres + Auth: email/password and OAuth) + **Google Gemini API**,
 deployable to **Vercel** with a free-tier **Supabase** project.
 
 ---
@@ -52,7 +52,7 @@ This project uses **Google Gemini's free tier** — no credit card, no paid plan
 3. Add it to `.env.local` as `GEMINI_API_KEY`.
 
 This is used server-side only (in `app/api/generate` and `app/api/growth`), so it's never
-exposed to the browser. The free tier (as of writing: `gemini-2.0-flash`, roughly 15
+exposed to the browser. The free tier (the code calls `gemini-3.5-flash`; limits at the time of writing were roughly 15
 requests/minute and 1,500/day) is more than enough for personal use or a small group of
 users. If you outgrow it, Groq's free tier (open-source models, very fast) is a drop-in
 alternative — swap the fetch URL and request shape in `app/api/generate/route.ts` and
