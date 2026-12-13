@@ -212,7 +212,7 @@ export async function POST() {
     // ------------------------------------------------------------
     // Create clients at request time, NOT at module/build time.
     // ------------------------------------------------------------
-    const supabase = createServerClient();
+    const supabase = await createServerClient();
     console.log("ENV CHECK", {
   supabaseUrl: !!process.env.NEXT_PUBLIC_SUPABASE_URL,
   anonKey: !!process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY,
