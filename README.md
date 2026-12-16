@@ -3,6 +3,10 @@
 Log what you build. Get a recruiter-friendly LinkedIn post, an auto-updating resume, and
 a "what to learn next" ranking backed by real job-posting skill frequency data — not a guess.
 
+![How it works: sign in, log an entry, server-side LLM, Postgres with RLS, skill gaps from job postings](docs/media/how-it-works.gif)
+
+*Animated overview of the system's flow (an illustration, not a screen recording).*
+
 Stack: **Next.js (App Router)** + **Supabase** (Postgres + Auth: email/password and OAuth) + **Google Gemini API**,
 deployable to **Vercel** with a free-tier **Supabase** project.
 
